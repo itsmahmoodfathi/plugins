@@ -1,3 +1,17 @@
+# Work Smarter Kits
+
+Open source kits for AI assistants. Add the marketplace once, install the kits you want:
+```
+/plugin marketplace add itsmahmoodfathi/work-smarter-kits
+/plugin install project-os@work-smarter-kits
+/plugin install mena-job-search@work-smarter-kits
+```
+
+| Kit | What it does |
+|---|---|
+| [project-os](plugins/project-os) | The best folder structure for any AI project (below) |
+| [mena-job-search](plugins/mena-job-search) | Job search for Egypt and the Middle East: local boards, ATS-safe CVs in English or Arabic, outreach, interviews and offers ([README](plugins/mena-job-search/README.md), [العربية](plugins/mena-job-search/README.ar.md)) |
+
 # Project OS
 
 **Give any AI project a memory that does not go stale.**
