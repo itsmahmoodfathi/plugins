@@ -1,0 +1,14 @@
+{
+  "name": "work-smarter-kits",
+  "description": "Open source kits that help anyone work smarter with AI assistants.",
+  "owner": {
+    "name": "itsmahmoodfathi"
+  },
+  "plugins": [
+    {
+      "name": "project-os",
+      "source": "./plugins/project-os",
+      "description": "Sets up and maintains the best folder structure for any AI project: AGENTS.md rules, a handoff file, short project instructions that never go stale."
+    }
+  ]
+}
