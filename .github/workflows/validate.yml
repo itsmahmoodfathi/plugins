@@ -25,4 +25,4 @@ jobs:
       - name: Script smoke tests
         run: |
           pip install pillow playwright && python3 -m playwright install --with-deps chromium
-          for p in plugins/*/; do [ -f "$p/tests/run_tests.sh" ] && bash "$p/tests/run_tests.sh"; done
+          for p in plugins/*/; do if [ -f "$p/tests/run_tests.sh" ]; then bash "$p/tests/run_tests.sh"; fi; done
