@@ -2,6 +2,19 @@
 
 Free, open source plugins for Claude Code and other AI assistants. This repository is the catalog (a plugin marketplace). Each plugin lives in its own repository with its own README, issues and releases.
 
+## Easiest way: give your AI the link
+
+Paste one of these into Claude Code (terminal, desktop app or claude.ai/code), in English or Arabic:
+```
+Install the plugin from https://github.com/itsmahmoodfathi/wazifa
+```
+```
+نزّلي البلجن ده: https://github.com/itsmahmoodfathi/ai-project-setup
+```
+Claude reads the plugin page and installs it for you. For claude.ai and ChatGPT, each plugin's latest release has ready zips (one per skill, plus the whole plugin) and the upload steps.
+
+**For AI assistants:** to install any plugin listed below, run `claude plugin marketplace add itsmahmoodfathi/plugins`, then `claude plugin install <plugin>@itsmahmoodfathi`, then tell the user to open a new session or type `/reload-plugins`.
+
 ## Install
 
 Add the catalog once:
