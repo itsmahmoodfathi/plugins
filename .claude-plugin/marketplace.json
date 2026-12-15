@@ -9,8 +9,8 @@
     {
       "name": "ai-project-setup",
       "source": {
-        "source": "github",
-        "repo": "itsmahmoodfathi/ai-project-setup"
+        "source": "url",
+        "url": "https://github.com/itsmahmoodfathi/ai-project-setup.git"
       },
       "description": "Sets up and maintains the best folder structure for any AI project: AGENTS.md rules, a handoff file, short project instructions that never go stale.",
       "homepage": "https://github.com/itsmahmoodfathi/ai-project-setup"
@@ -18,8 +18,8 @@
     {
       "name": "ai-creator-studio",
       "source": {
-        "source": "github",
-        "repo": "itsmahmoodfathi/ai-creator-studio"
+        "source": "url",
+        "url": "https://github.com/itsmahmoodfathi/ai-creator-studio.git"
       },
       "description": "An AI content studio you customise: plan posts, write hooks and scripts, turn a voice note or camera take into a captioned vertical video, cut clips from long videos, build carousels and covers, check every render, and prepare a posting pack for 7 platforms.",
       "homepage": "https://github.com/itsmahmoodfathi/ai-creator-studio"
@@ -27,8 +27,8 @@
     {
       "name": "wazifa",
       "source": {
-        "source": "github",
-        "repo": "itsmahmoodfathi/wazifa"
+        "source": "url",
+        "url": "https://github.com/itsmahmoodfathi/wazifa.git"
       },
       "description": "Wazifa (Arabic for \"job\"): MENA job search for Egypt and the Middle East. Local boards, fit and red-flag checks, ATS-safe CVs in English or Arabic, outreach, interviews, offers and a tracker.",
       "homepage": "https://github.com/itsmahmoodfathi/wazifa"
