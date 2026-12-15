@@ -7,22 +7,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Install ffmpeg
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg
-      - name: Privacy check (generic patterns; the personal deny list stays local)
+      - name: Privacy check
         run: python3 tools/privacy_check.py
-      - name: Plugin and marketplace validation
+      - name: Marketplace validation
         run: |
           npm install -g @anthropic-ai/claude-code
           claude plugin validate .
-          for p in plugins/*/; do claude plugin validate "$p"; done
-      - name: Script smoke tests
-        run: |
-          pip install pillow playwright && python3 -m playwright install --with-deps chromium
-          for p in plugins/*/; do if [ -f "$p/tests/run_tests.sh" ]; then bash "$p/tests/run_tests.sh"; fi; done

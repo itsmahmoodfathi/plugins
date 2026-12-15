@@ -1,24 +1,28 @@
 {
-  "name": "work-smarter-kits",
-  "description": "Open source kits that help anyone work smarter with AI assistants.",
+  "name": "itsmahmoodfathi",
+  "description": "Free, open source plugins by itsmahmoodfathi for Claude Code and other AI assistants. Each plugin lives in its own repository.",
   "owner": {
-    "name": "itsmahmoodfathi"
+    "name": "itsmahmoodfathi",
+    "url": "https://github.com/itsmahmoodfathi"
   },
   "plugins": [
     {
       "name": "project-os",
-      "source": "./plugins/project-os",
-      "description": "Sets up and maintains the best folder structure for any AI project: AGENTS.md rules, a handoff file, short project instructions that never go stale."
-    },
-    {
-      "name": "mena-job-search",
-      "source": "./plugins/mena-job-search",
-      "description": "Job search for Egypt and the Middle East: local boards, fit and red-flag checks, ATS-safe CVs in English or Arabic, outreach, interviews, offers and a tracker."
+      "source": { "source": "github", "repo": "itsmahmoodfathi/project-os" },
+      "description": "Sets up and maintains the best folder structure for any AI project: AGENTS.md rules, a handoff file, short project instructions that never go stale.",
+      "homepage": "https://github.com/itsmahmoodfathi/project-os"
     },
     {
       "name": "creator-studio",
-      "source": "./plugins/creator-studio",
-      "description": "An AI content studio you customise: plan posts, write hooks and scripts, turn a voice note or camera take into a captioned vertical video, cut clips from long videos, build carousels and covers, check every render, and prepare a posting pack for 7 platforms."
+      "source": { "source": "github", "repo": "itsmahmoodfathi/creator-studio" },
+      "description": "An AI content studio you customise: plan posts, write hooks and scripts, turn a voice note or camera take into a captioned vertical video, cut clips from long videos, build carousels and covers, check every render, and prepare a posting pack for 7 platforms.",
+      "homepage": "https://github.com/itsmahmoodfathi/creator-studio"
+    },
+    {
+      "name": "mena-job-search",
+      "source": { "source": "github", "repo": "itsmahmoodfathi/mena-job-search" },
+      "description": "Job search for Egypt and the Middle East: local boards, fit and red-flag checks, ATS-safe CVs in English or Arabic, outreach, interviews, offers and a tracker.",
+      "homepage": "https://github.com/itsmahmoodfathi/mena-job-search"
     }
   ]
 }

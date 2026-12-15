@@ -1,13 +1,5 @@
 # Contributing
 
-1. Keep kits generic: no personal names, handles, brand colours, fonts, photos or media. Examples use neutral sample values.
-2. Skills: one folder per skill with a `SKILL.md` (name and a description that says when to use it). Keep it short and point to `references/` for depth.
-3. Scripts: Python standard library plus ffmpeg. Optional extras must degrade gracefully with a one-line install hint.
-4. Add or update a smoke test in `plugins/<kit>/tests/run_tests.sh` using synthetic media only.
-5. Run before every pull request:
-   ```bash
-   python3 tools/privacy_check.py
-   claude plugin validate . && claude plugin validate plugins/creator-studio
-   bash plugins/creator-studio/tests/run_tests.sh
-   ```
-6. Releases: `python3 tools/release.py <kit> patch|minor|major "what changed"`, then tag and push. Users receive an update only when the version changes.
+This repository is only the catalog. To improve a plugin, open an issue or pull request in that plugin's own repository (links in README.md).
+
+To add a plugin to the catalog: add an entry to `.claude-plugin/marketplace.json` with a `github` source, add a row to README.md, then run `claude plugin validate .` and `python3 tools/privacy_check.py`.
