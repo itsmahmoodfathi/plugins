@@ -1,0 +1,10 @@
+# One sentence per line, an empty line between sentences (easy to read from a teleprompter).
+# Lines starting with # are notes and are never read aloud or captioned.
+
+This is a sample opening line that names the problem.
+
+This line shows the turn: the thing most people miss.
+
+This line gives the payoff in one plain sentence.
+
+Follow for more.

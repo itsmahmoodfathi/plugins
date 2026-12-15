@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="{{lang}}" dir="{{dir}}">
+<head>
+<meta charset="utf-8">
+<style>
+  :root {
+    --bg: {{background}}; --surface: {{surface}}; --text: {{text}}; --muted: {{muted}};
+    --accent: {{accent}}; --highlight: {{highlight}};
+    --heading: "{{heading}}", system-ui, sans-serif; --body: "{{body}}", system-ui, sans-serif;
+    --w: {{width}}px; --h: {{height}}px;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: var(--w); height: var(--h); background: var(--bg); color: var(--text); }
+  .slide { width: var(--w); height: var(--h); padding: 110px 96px; display: flex; flex-direction: column; justify-content: center; gap: 40px; position: relative; overflow: hidden; }
+  .kicker { font: 700 30px var(--body); letter-spacing: .08em; color: var(--highlight); }
+  h1 { font: 800 92px/1.05 var(--heading); }
+  h2 { font: 800 68px/1.1 var(--heading); }
+  p, li { font: 400 40px/1.4 var(--body); color: var(--text); }
+  ul { padding-inline-start: 1.1em; display: grid; gap: 22px; }
+  li::marker { color: var(--accent); }
+  .quote h2 { font-size: 76px; }
+  .quote p { color: var(--muted); font-size: 32px; }
+  .bar { position: absolute; inset-inline-start: 96px; bottom: 70px; height: 8px; width: calc(var(--w) - 192px); background: var(--surface); border-radius: 8px; }
+  .bar i { display: block; height: 100%; width: {{progress}}%; background: var(--accent); border-radius: 8px; }
+  .foot { position: absolute; bottom: 100px; inset-inline-end: 96px; font: 600 28px var(--body); color: var(--muted); }
+  .note { font: 600 32px var(--body); color: var(--accent); }
+  .cta { align-items: flex-start; }
+  .cta .handle { font: 700 44px var(--body); color: var(--highlight); }
+</style>
+</head>
+<body>{{content}}</body>
+</html>

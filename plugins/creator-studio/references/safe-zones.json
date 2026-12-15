@@ -1,0 +1,8 @@
+{
+  "_readme": "Approximate UI overlays on a 1080x1920 vertical video, in pixels from each edge. Platforms move their buttons; measure your own phone screenshots and replace these numbers for exact checks.",
+  "vertical_1080x1920": {
+    "reels":  {"top": 220, "bottom": 420, "left": 60, "right": 150},
+    "tiktok": {"top": 160, "bottom": 480, "left": 60, "right": 160},
+    "shorts": {"top": 200, "bottom": 400, "left": 60, "right": 150}
+  }
+}

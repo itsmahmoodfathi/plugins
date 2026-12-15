@@ -1,0 +1,10 @@
+{
+  "_readme": "One object per slide. kinds: cover, body, list, quote, cta. Text only; keep 12 to 30 words a slide. Colours and fonts come from studio/brand.json.",
+  "slides": [
+    {"kind": "cover", "kicker": "SAVE THIS", "title": "3 habits that save one hour a day", "note": "Swipe"},
+    {"kind": "body", "title": "1. Batch the small tasks", "body": "Answer messages twice a day instead of all day. Context switching costs more than the messages."},
+    {"kind": "list", "title": "2. Write the plan first", "items": ["Goal in one line", "Three steps", "One check at the end"]},
+    {"kind": "quote", "title": "What you measure improves.", "body": "Common saying in management"},
+    {"kind": "cta", "title": "Follow for one practical idea a day"}
+  ]
+}

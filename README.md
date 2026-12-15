@@ -5,12 +5,14 @@ Open source kits for AI assistants. Add the marketplace once, install the kits y
 /plugin marketplace add itsmahmoodfathi/work-smarter-kits
 /plugin install project-os@work-smarter-kits
 /plugin install mena-job-search@work-smarter-kits
+/plugin install creator-studio@work-smarter-kits
 ```
 
 | Kit | What it does |
 |---|---|
 | [project-os](plugins/project-os) | The best folder structure for any AI project (below) |
 | [mena-job-search](plugins/mena-job-search) | Job search for Egypt and the Middle East: local boards, ATS-safe CVs in English or Arabic, outreach, interviews and offers ([README](plugins/mena-job-search/README.md), [العربية](plugins/mena-job-search/README.ar.md)) |
+| [creator-studio](plugins/creator-studio) | An AI content studio with your own brand kit: hooks and scripts, voice note or camera take to a captioned vertical video (Arabic and other right-to-left languages included), clips from long videos, carousels, covers, render checks and a posting pack for 7 platforms ([README](plugins/creator-studio/README.md)) |
 
 # Project OS
 

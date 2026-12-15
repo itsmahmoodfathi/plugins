@@ -1,0 +1,52 @@
+{
+  "_readme": "Your studio's brand kit. Every script and skill reads colours, fonts and sizes from here, never from code. Replace the sample values with yours (the setup skill can interview you and fill it in).",
+  "name": "Sample Studio",
+  "handle": "@your_handle",
+  "language": "en",
+  "direction": "ltr",
+  "colors": {
+    "background": "#121212",
+    "surface": "#1F1F1F",
+    "text": "#FFFFFF",
+    "muted": "#B8B8B8",
+    "accent": "#3D8BFF",
+    "highlight": "#FFC83D"
+  },
+  "fonts": {
+    "_readme": "Font family names as installed on your computer. Use fonts whose licence allows your use. Sans and Serif are safe system fallbacks.",
+    "heading": "Sans",
+    "body": "Sans",
+    "mono": "Monospace"
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "longWidth": 1920,
+    "longHeight": 1080,
+    "generatedVoiceLufs": -14,
+    "truePeakMax": -1.0
+  },
+  "captions": {
+    "fontSize": 72,
+    "maxWordsPerLine": 4,
+    "maxLines": 2,
+    "marginBottom": 560,
+    "outline": 4,
+    "activeWordColor": "highlight",
+    "uppercase": false
+  },
+  "carousel": {
+    "width": 1080,
+    "height": 1350,
+    "minTextPx": 26
+  },
+  "contrastMin": 4.5,
+  "cta": {
+    "default": "Follow for more",
+    "_readme": "One call to action per post. Only promise a link or a freebie you can actually deliver."
+  },
+  "platforms": ["youtube", "instagram", "tiktok", "facebook", "linkedin", "x", "threads"],
+  "postTime": "20:00",
+  "timezone": "UTC"
+}

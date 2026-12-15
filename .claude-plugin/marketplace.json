@@ -14,6 +14,11 @@
       "name": "mena-job-search",
       "source": "./plugins/mena-job-search",
       "description": "Job search for Egypt and the Middle East: local boards, fit and red-flag checks, ATS-safe CVs in English or Arabic, outreach, interviews, offers and a tracker."
+    },
+    {
+      "name": "creator-studio",
+      "source": "./plugins/creator-studio",
+      "description": "An AI content studio you customise: plan posts, write hooks and scripts, turn a voice note or camera take into a captioned vertical video, cut clips from long videos, build carousels and covers, check every render, and prepare a posting pack for 7 platforms."
     }
   ]
 }
