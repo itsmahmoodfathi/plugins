@@ -7,13 +7,13 @@
   },
   "plugins": [
     {
-      "name": "ai-project-setup",
+      "name": "wazifa",
       "source": {
         "source": "url",
-        "url": "https://github.com/itsmahmoodfathi/ai-project-setup.git"
+        "url": "https://github.com/itsmahmoodfathi/wazifa.git"
       },
-      "description": "Sets up and maintains the best folder structure for any AI project: AGENTS.md rules, a handoff file, short project instructions that never go stale.",
-      "homepage": "https://github.com/itsmahmoodfathi/ai-project-setup"
+      "description": "Job search for Egypt and the Middle East: find fitting jobs on local boards, check fit and red flags, tailor an ATS-safe CV in English or Arabic, write outreach, prepare for interviews and offers, and track every application. You press Submit.",
+      "homepage": "https://github.com/itsmahmoodfathi/wazifa"
     },
     {
       "name": "ai-creator-studio",
@@ -21,17 +21,17 @@
         "source": "url",
         "url": "https://github.com/itsmahmoodfathi/ai-creator-studio.git"
       },
-      "description": "An AI content studio you customise: plan posts, write hooks and scripts, turn a voice note or camera take into a captioned vertical video, cut clips from long videos, build carousels and covers, check every render, and prepare a posting pack for 7 platforms.",
+      "description": "An AI content studio you customise: plan posts, write hooks and scripts, turn a voice note or camera take into a captioned vertical video, cut clips from long videos, build carousels and covers, check every render, and prepare a posting pack for 7 platforms. Your brand lives in your project, not in the plugin.",
       "homepage": "https://github.com/itsmahmoodfathi/ai-creator-studio"
     },
     {
-      "name": "wazifa",
+      "name": "ai-project-setup",
       "source": {
         "source": "url",
-        "url": "https://github.com/itsmahmoodfathi/wazifa.git"
+        "url": "https://github.com/itsmahmoodfathi/ai-project-setup.git"
       },
-      "description": "Wazifa (Arabic for \"job\"): MENA job search for Egypt and the Middle East. Local boards, fit and red-flag checks, ATS-safe CVs in English or Arabic, outreach, interviews, offers and a tracker.",
-      "homepage": "https://github.com/itsmahmoodfathi/wazifa"
+      "description": "Gives any AI project (code or not) a memory in its own folder: one rules file every assistant reads, a handoff file that carries the state between sessions, and short project instructions that never go stale.",
+      "homepage": "https://github.com/itsmahmoodfathi/ai-project-setup"
     }
   ]
 }
