@@ -2,17 +2,25 @@ name: validate
 on:
   push:
   pull_request:
+  schedule:
+    - cron: "0 6 1 * *"  # once a month: the AI tools and system packages change
+permissions:
+  contents: read
 jobs:
-  validate:
+  structure:
+    name: structure and privacy
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
-          node-version: "22"
-      - name: Privacy check
+          python-version: "3.13"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+      - name: Privacy check (generic patterns; the personal deny list stays local)
         run: python3 tools/privacy_check.py
-      - name: Marketplace validation
+      - name: Claude Code validation
         run: |
           npm install -g @anthropic-ai/claude-code
           claude plugin validate .
