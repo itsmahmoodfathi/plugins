@@ -16,7 +16,7 @@
 
 ## التثبيت
 
-**تطبيق Claude أو claude.ai:** افتح **Customize** وبعدها **Plugins** وبعدها **Add** وبعدها **Add marketplace**. الصق `itsmahmoodfathi/plugins`، ودوس **Add** جنب البلجن اللي عايزه.
+**تطبيق Claude أو claude.ai:** افتح **Plugins** من القايمة الجانبية، وبعدها **Add** وبعدها **Add marketplace**. (في بعض حسابات الشغل هتلاقي **Customize** الأول.) الصق `itsmahmoodfathi/plugins`، ودوس **Add** جنب البلجن اللي عايزه.
 
 **Claude Code:** الصق السطر ده وهو هينزّل لوحده:
 

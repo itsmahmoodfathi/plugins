@@ -16,7 +16,7 @@ Each plugin has its own page with a demo, steps for every AI tool, and help.
 
 ## Install
 
-**Claude app or claude.ai, no terminal needed:** open **Customize**, then **Plugins**, then **Add**, then **Add marketplace**. Paste `itsmahmoodfathi/plugins`, then press **Add** next to the plugin you want.
+**Claude app or claude.ai, no terminal needed:** open **Plugins** in the sidebar, then **Add**, then **Add marketplace**. (Some work accounts still show **Customize** first.) Paste `itsmahmoodfathi/plugins`, then press **Add** next to the plugin you want.
 
 **Claude Code:** paste this and it installs itself:
 ```
