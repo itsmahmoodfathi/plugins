@@ -1,4 +1,4 @@
-<p align="center"><img alt="Free plugins for any AI tool: Wazifa, AI Creator Studio, AI Project Setup" src="assets/readme-hero.png" width="100%"></p>
+<p align="center"><img alt="Free plugins for any AI tool: Wazifa, AI Creator Studio, AI Project Setup" src="assets/readme-hero.svg" width="100%"></p>
 
 <p align="center"><a href="#install"><b>Install</b></a> · <a href="#for-ai-assistants">For AI assistants</a> · <a href="README.ar.md"><b>بالعربي</b></a></p>
 

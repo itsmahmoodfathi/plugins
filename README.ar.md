@@ -1,4 +1,4 @@
-<p align="center"><img alt="إضافات مجانية لأي أداة AI" src="assets/readme-hero-ar.png" width="100%"></p>
+<p align="center"><img alt="إضافات مجانية لأي أداة AI" src="assets/readme-hero-ar.svg" width="100%"></p>
 
 <p align="center"><a href="README.md"><b>English</b></a></p>
 
